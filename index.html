@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>The Wonders of Space — Home</title>
+  <style>
+    :root{
+      --bg1:#020024; --bg2:#090979; --card: rgba(255,255,255,0.06);
+      --accent:#6EE7B7; --accent2:#7DD3FC;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;font-family:Inter,Segoe UI,Arial; color:#e6f0ff;
+      background: radial-gradient(circle at 20% 10%, #07103a 0%, var(--bg2) 40%, #000 100%);
+      min-height:100vh; display:flex; align-items:center; justify-content:center; padding:30px;
+    }
+    .wrap{
+      width:100%; max-width:980px; text-align:center;
+    }
+    header{padding:28px 16px; border-radius:14px; background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent); box-shadow:0 8px 30px rgba(2,6,23,0.7)}
+    h1{margin:0; font-size:2.2rem; letter-spacing:1px; text-shadow:0 6px 30px rgba(124,58,237,0.15)}
+    p.lead{margin:12px auto 18px; max-width:72%; color:#cfe8ff; line-height:1.6}
+    .grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; margin-top:22px}
+    .card{
+      background:var(--card); padding:18px; border-radius:12px; text-align:left;
+      transition:transform .22s ease, box-shadow .22s ease; cursor:pointer; border:1px solid rgba(255,255,255,0.03);
+    }
+    .card:hover{transform:translateY(-6px); box-shadow:0 20px 40px rgba(2,6,23,0.6)}
+    .card h3{margin:0 0 8px; color:var(--accent); font-size:1.05rem}
+    .card p{margin:0; color:#dbeeff; line-height:1.5; font-size:0.95rem}
+    .links{margin-top:18px}
+    .btn{
+      display:inline-block; padding:10px 16px; border-radius:999px; background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:#012; font-weight:700; text-decoration:none; margin:6px;
+    }
+    footer{margin-top:20px; font-size:0.85rem; color:#c7d9ff}
+    .topnav{margin-top:12px}
+    .topnav a{color:#9fe7ff; text-decoration:none; margin:0 8px; font-weight:600}
+    @media (max-width:520px){ h1{font-size:1.6rem} p.lead{max-width:92%} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🌌 The Wonders of Space</h1>
+      <p class="lead">A tiny interactive exploration — planets, stars, black holes and galaxies. Click any card to open a full page with more reading and quick facts.</p>
+      <div class="topnav">
+        <a href="index.html">Home</a> •
+        <a href="planets.html">Planets</a> •
+        <a href="stars.html">Stars</a> •
+        <a href="blackholes.html">Black Holes</a> •
+        <a href="galaxies.html">Galaxies</a>
+      </div>
+    </header>
+
+    <div class="grid" style="margin-top:22px">
+      <a class="card" href="planets.html">
+        <h3>🪐 Planets</h3>
+        <p>Meet the worlds of our solar system — from scorching Mercury to icy Neptune. Learn quick facts about each planet and why they’re unique.</p>
+      </a>
+
+      <a class="card" href="stars.html">
+        <h3>⭐ Stars</h3>
+        <p>How stars form, live and die — and what their colors and sizes tell us. Includes brief facts about supernovae and neutron stars.</p>
+      </a>
+
+      <a class="card" href="blackholes.html">
+        <h3>🕳️ Black Holes</h3>
+        <p>What is an event horizon? How do black holes form? Read about supermassive black holes and the science behind them.</p>
+      </a>
+
+      <a class="card" href="galaxies.html">
+        <h3>🌌 Galaxies</h3>
+        <p>Discover the Milky Way and its neighbors, galaxy shapes, and why galaxies hold the story of cosmic evolution.</p>
+      </a>
+    </div>
+
+    <div class="links" style="text-align:center">
+      <a class="btn" href="planets.html">Start Exploring</a>
+      <a class="btn" href="stars.html">Discover Stars</a>
+    </div>
+
+    <footer>
+      Made by Anant • Open these pages locally or host them on GitHub Pages to share. <br>
+      Tip: keep all files in one folder so links work correctly.
+    </footer>
+  </div>
+</body>
+</html
